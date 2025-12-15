@@ -1,0 +1,86 @@
+\section{Keynesian Model}
+
+\underline{Key Idea}: business cycles are driven by fluctuations in aggregate demand.\\[0.5em]
+\underline{Key Assumptions}: prices and wages do not fully adjust in short run (`sticky prices').\\[0.5em]
+\underline{Key Implications}: output can be demand-determined, and recessions can be fought by
+policies that stimulate demand. \\[0.5em]
+\underline{Key Policy Conclusion}: government interventions can stabilise
+business cycle fluctuations by stabilising aggregate demand.
+
+
+\subsection{Planned Aggregate Expenditure}
+First, we discuss the closed economy version wherein there are no exports and imports.
+Now, let \emph{PAE} denote \emph{planned aggregate expenditure}: spending that the public
+and private sector intend to do.
+\[
+PAE = C + I + G
+\]
+Here, \textit{C} is the planned consumption, \textit{I} is the planned investments, and
+\textit{G} is the planned government expenditure.
+
+
+\subsubsection{Planned Consumption}
+Firstly, it should be understood that a person's consumption is based on their income. Therefore,
+it should be no surprise that the planned consumption is a function of their disposable income.
+Here, we assume that it is linear.
+\[
+C = \bar{C} + c(Y - T), \ \text{where} \ \ 0 < c < 1.
+\]
+Here,\\[0.5em]
+\(\bar{C} = \text{autonomous consumption}\)\\[0.5em]
+\(c = \text{marginal propensity to consume (MPC)}\)\\[0.5em]
+\(Y = \text{aggregate income}\)\\[0.5em]
+\(T = \text{aggregate taxes.}\)\\[0.5em]
+In the consumption function, \((Y-T)\) is called the \emph{disposable income} or income after taxes.
+From the function, it can be said that a person is willing to spend only a fraction of their disposable income. This willingness
+is governed by \(c\); the \emph{marginal propensity to consume}.
+For instance, if \(c = 0.7\), a person is willing to spend 70\% of their income, and will save the other 30\%.
+The plot of a planned consumption function looks like:
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    width=12cm,
+    height=8cm,
+    xmin=0, xmax=100,
+    ymin=0, ymax=100,
+    xlabel={Disposable Income, $Y - T$},
+    ylabel={Planned Consumption},
+    legend style={at={(0.05,0.95)}, anchor=north west},
+    axis lines=left,
+]
+
+% Consumption function: C = 30 + 0.2(Y - T)
+\addplot[
+    red,
+    thick
+] coordinates {
+    (0,30)
+    (100,50)
+};
+\addlegendentry{Consumption Function}
+
+% 45-degree line
+\addplot[
+    black,
+    dashed,
+    thick
+] coordinates {
+    (0,0)
+    (100,100)
+};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+where, the y-intercept of the red line is \(\bar{C}\), and its slope is \(c\) (MPC).
+
+
+\subsubsection{Planned Investment and Government Expenditure}
+Planned investment and government spending is assumed exogenous.
+\[
+I = \bar{I} \quad \text{and} \quad G = \bar{G} \quad \text{and} \quad T = \bar{T}
+\]
+
+
+\subsection{Keynesian Equilibrium}
