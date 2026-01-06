@@ -16,13 +16,13 @@ and private sector intend to do.
 PAE = C + I + G
 \]
 Here, \textit{C} is the planned consumption, \textit{I} is the planned investments, and
-\textit{G} is the planned government expenditure.
+\textit{G} is the planned government expenditure. We also assume a closed economy.
 
 
 \subsubsection{Planned Consumption}
 Firstly, it should be understood that a person's consumption is based on their income. Therefore,
 it should be no surprise that the planned consumption is a function of their disposable income.
-Here, we assume that it is linear.
+We also assume that it is linear.
 \[
 C = \bar{C} + c(Y - T), \ \text{where} \ \ 0 < c < 1.
 \]
@@ -84,3 +84,278 @@ I = \bar{I} \quad \text{and} \quad G = \bar{G} \quad \text{and} \quad T = \bar{T
 
 
 \subsection{Keynesian Equilibrium}
+We now look for an \emph{equilibrium} where the PAE equals \emph{actual aggregate expenditure} or output (AE).
+The equilibrium condition, therefore, is:
+\[
+PAE \; = \; AE \; \; \; (=Y)
+\]
+
+This is the \emph{Keynesian equilibrium level of output}.
+To find this Keynesian equilibrium level of output, we use the equilibrium condition.
+\[
+PAE = C + I + G \quad \text{and} \quad AE = Y
+\]
+\[
+\therefore \; PAE = AE \; \Rightarrow \; Y = C + I + G
+\]
+We also know that \(C = \bar{C} + c(Y - T)\), \(I = \bar{I}\), \(G = \bar{G}\), and \(T = \bar{T}\).
+\begin{equation}
+    \boxed{Y = \bar{C} + c(Y - \bar{T}) + \bar{I} + \bar{G}}
+\end{equation}
+
+In equation (1), there are several exogenous variables which we assume to be constant.
+These are \(\bar{C}\), \(c\), \(\bar{T}\), \(\bar{I}\), and \(\bar{G}\). Therefore, equation (1)
+has one unknown variable for which we can solve; \(Y\).
+
+\[
+Y = \bar{C} + c(Y - \bar{T}) + \bar{I} + \bar{G} \;\; \Rightarrow \;\; Y = \bar{C} + cY - c\bar{T} + \bar{I} + \bar{G}
+\]
+\[
+\Rightarrow Y - cY = \bar{C} - c\bar{T} + \bar{I} + \bar{G} \;\; \Rightarrow \;\; Y(1-c) = \bar{C} - c\bar{T} + \bar{I} + \bar{G}
+\]
+\[
+\therefore \; Y = \frac{1}{1-c}\left(\bar{C} - c\bar{T} + \bar{I} + \bar{G}\right)
+\]
+
+\dfn{Keynesian Equilibrium Output Level}{
+\[
+Y^E = \frac{1}{1-c}\left(\bar{C} - c\bar{T} + \bar{I} + \bar{G}\right)
+\]}
+
+\nt{
+Needless to say, there may be
+deviations from the equilibrium, but even if that happens, the level of output will eventually
+revert back to the equilibrium level of output.
+
+\begin{itemize}
+    \item \(PAE < AE \; \; (= Y)\) \(\Rightarrow\) surprisingly low demand \(\Rightarrow\) firms will face an
+    unplanned increase in inventory \(\Rightarrow\) firms will produce less
+    \item \(PAE > AE \; \; (= Y)\) \(\Rightarrow\) surprisingly high demand \(\Rightarrow\) firms will face an
+    unplanned decrease in inventory \(\Rightarrow\) firms will produce more
+\end{itemize}}
+
+
+\subsubsection{How Output depends on \texorpdfstring{\(\bar{C}\)}{}, \texorpdfstring{\(\bar{I}\)}{}, \texorpdfstring{\(\bar{G}\)}{}, and \texorpdfstring{\(\bar{T}\)}{}}
+Firstly, governments in most economies conduct fiscal policy. Fiscal policy involves changes in government spending
+and taxation. These are done to stimulate demand in times of recession or curb it in times of expansion.
+
+\bigskip
+
+Fiscal Policy Effects:
+\begin{itemize}
+    \item increase in autonomous government spending \(\bar{G}\) increases \(Y\)
+    \item increase in autonomous taxation \(\bar{T}\) decreases \(Y\)
+\end{itemize}
+
+Other shifts in demand:
+\begin{itemize}
+    \item increase in autonomous consumption \(\bar{C}\) increases \(Y\)
+    \item increase in autonomous investment \(\bar{I}\) increases \(Y\)
+\end{itemize}
+
+These are relatively straightforward conclusions to draw from the equation of equilibrium output.
+However, the \emph{size} of these effects is not as apparent. Therefore, we must analyse the
+size of the effects.
+
+
+\newpage
+
+
+\subsubsection{Government Spending Multiplier}
+Suppose that an economy is going through a period of recession. To alleviate this, the government
+decides to conduct fiscal policy by increasing government spending. What portion of every dollar
+spent actually reaches the economy? Is it 1-to-1 or less than 1-to-1 or more than 1-to-1?
+
+\bigskip
+
+To analyse, consider the Keynesian equilibrium level of output:
+\[
+Y = \frac{1}{1-c}\left(\bar{C} - c\bar{T} + \bar{I} + \bar{G}\right)
+\]
+\[
+\Rightarrow \; Y = \frac{1}{1-c}\left(\bar{C} - c\bar{T} + \bar{I}\right) + \frac{1}{1-c} \bar{G}
+\]
+Here, the first derivative of \(Y\) with respect to \(\bar{G}\) is:
+\[
+\dv{Y}{\bar{G}} = \frac{1}{1-c} \quad \text{where} \quad 0 < c < 1
+\]
+\[
+\therefore \; \; \dv{Y}{\bar{G}} = \frac{1}{1-c} > 1
+\]
+Therefore, an increase in \(\bar{G}\) increases \(Y\) by more than one-for-one. This is known
+as the \emph{multiplier effect}.
+
+\ex{Government Spending Multiplier}{
+If \(c = 0.6\) and \(\bar{G}\) increases by \$20 billion, then \(Y\) increases by
+\[
+\dv{Y}{\bar{G}} \times \$20\text{b} = \frac{1}{1-c} \times \$20\text{b} = \frac{1}{0.4} \times \$20\text{b} = \$50\text{b}
+\]
+If \(c = 0.6\) and \(\bar{G}\) decreases by \$12 billion, then \(Y\) decreases by
+\[
+\dv{Y}{\bar{G}} \times -\$12\text{b} = \frac{1}{1-c} \times -\$12\text{b} = \frac{1}{0.4} \times -\$12\text{b} = -\$30\text{b}
+\]}
+
+\bigskip
+
+Mathematically, the government spending multiplier makes sense. However, it is imperative to understand the
+economic intuition behind it.
+
+Suppose that there are three people in an economy. The government decides to hand out an additional \$1 to one
+person. What happens?
+\begin{center}
+    \includegraphics[scale=0.75]{GSM}
+\end{center}
+Here, And \$1 increase in \(Y\) increases consumption \(C\) by \$c which adds
+further to the increase in \(Y\).
+If done in an economy with a large number of people, the total consumption would be:
+\[
+1 + c + c^2 + c^3 + \dots = \frac{1}{1-c}
+\]
+
+
+\subsubsection{Balanced Budget Multiplier}
+Suppose we finance the increase in government spending \(\bar{G}\) talked about in section 2.2.2 with an
+increase in taxes \(\bar{T}\) (\(\bar{T} = \bar{G}\)). Then, the total effect on output is the sum
+of the changes:
+\[
+\dv{Y}{\bar{G}} + \dv{Y}{\bar{T}} \;\; = \;\; \frac{1}{1-c} + \frac{-c}{1-c} \;\; = \;\; 1
+\]
+In this case, an increase in \(\bar{G}\) increases \(Y\) by one-for-one.
+
+
+\newpage
+
+
+\subsection{Investment and Savings}
+The investment and savings approach to the Keynesian model is discussed. It is imperative
+to realise that the investment and savings approach will yield the same result as the planned
+aggregate expenditure approach for the Keynesian equilibrium level of output.
+
+
+\subsubsection{Private and Public Savings}
+Firstly, private savings is defined as disposable income less consumption.
+\begin{equation}
+    S = (Y - T) - C
+\end{equation}
+Then, the national income accounting identity (for a closed economy) is:
+\begin{equation}
+    Y = C + I + G
+\end{equation}
+Here, we can substitute for \(Y\) in equation (2) from equation (3):
+\[
+S = (C + I + G - T) - C \;\; \Rightarrow \;\; S = I + G - T
+\]
+\[
+\boxed{\therefore \; I = S + (T - G)}
+\]
+As evident, investment is equal to \emph{total savings}. There are two components to total savings:
+\begin{enumerate}
+    \item \emph{private savings}: \(S\)
+    \item \emph{public savings}: \(T - G\)
+\end{enumerate}
+Therefore, in a closed economy, investment is equal to private savings plus public savings.
+Private savings refers to savings of households and firms. Public savings refers to savings of
+the government; excess tax revenue \(T\) over government spending \(G\).
+
+\newpage
+
+From public savings, we can say that:
+\begin{itemize}
+    \item If \(T > G\), the government has a \emph{fiscal surplus}
+    \item If \(T < G\), the government has a \emph{fiscal deficit}
+\end{itemize}
+
+\dfn{Fiscal Surplus}{
+When the government's tax revenue exceeds its spending:
+\[T > G\]}
+\dfn{Fiscal Deficit}{
+When the government's spending exceeds its tax revenue:
+\[T < G\]}
+
+
+\subsubsection{Planned Private Savings}
+Now, we can construct the planned savings and planned investment functions.
+Firstly, the private savings function is:
+\[
+S = (Y - T) - C
+\]
+Recall that \(C = \bar{C} + c(Y - T)\). Therefore,
+\[
+S = (Y - T) - (\bar{C} + c(Y - T)) = (Y - T) - \bar{C} - c(Y - T) = (1-c)(Y - T) - \bar{C}
+\]
+Here, \(1-c\) is called the \emph{marginal propensity to save} (MPS). If marginal propensity to consume is
+\(c = 0.7\), then the marginal propensity to save is \(1-c = 0.3\). A person saves 30\% of their disposable income.
+
+\medskip
+Therefore, planned private savings is:
+\[
+S = (1-c)(Y - T) - \bar{C}
+\]
+
+\subsubsection{Equilibrium Output}
+Similar to before, we assume that planned investment \(I\), government spending \(G\), and taxes \(T\) are exogenous.
+\[
+I = \bar{I} \quad \text{and} \quad G = \bar{G} \quad \text{and} \quad T = \bar{T}
+\]
+Now, we look for an equilibrium where planned investment equals planned savings.
+\[
+I = S + T - G
+\]
+\[
+\bar{I} = (1-c)(Y - \bar{T}) - \bar{C} + \bar{T} - \bar{G}
+\]
+Rearranging for \(Y\) yields:
+\[
+Y = \frac{1}{1-c}\left(\bar{C} - c\bar{T} + \bar{I} + \bar{G}\right)
+\]
+\nt{
+Notice that this is the same Keynesian equilibrium level of output as derived using the planned aggregate expenditure approach.
+This is not a surprise, as both approaches are simply two sides of the same coin.}
+
+
+\subsection{Paradox of Thrift}
+Is saving more a good thing for the economy? Intuitively, one would think so. After all, saving more means that there is more
+funds available for investment. However, in the Keynesian model, an increase in saving can actually lead to a decrease in output.
+This is known as the \emph{paradox of thrift}.
+
+\medskip
+More saving means less consumption demand, hence less output. The key idea is that if output is demand determined,
+individual households being thrifty may paradoxically be harmful to the economy overall.
+
+\newpage
+
+Firstly, the planned private savings function is:
+\[
+S = (1-c)(Y - T) - \bar{C}
+\]
+We can assume the tax to be zero for simplicity. Therefore,
+\[S = (1-c)Y - \bar{C}\]
+Now, this can be plotted as:
+\begin{center}
+    \includegraphics[scale=0.65]{PPS1}
+\end{center}
+Consider a scenario where people want to save more. This would imply a decrease in autonomous consumption \(\bar{C}\).
+This shifts the planned private savings function upwards. The new equilibrium is at a lower level of output.
+
+\medskip
+To alleviate this recession caused by increased saving, the government can conduct expansionary fiscal policy.
+This involves increasing government spending \(\bar{G}\). Public dissaving (deficit spending) can usefully
+oﬀset an increase in private savings.
+
+\ex{Paradox of Thrift}{
+Suppose \(c = 0.5\), \(\bar{C} = 200\), \(\bar{I} = 100\), and \(\bar{G} = \bar{T} = 0\).
+
+\medskip
+Equilibrium output is: \(Y = \frac{1}{1-0.5}(200 + 100) = \frac{1}{0.5}(300) = 600\)
+
+\medskip
+Now, suppose that there is an increase in planned private savings due to a decrease in autonomous consumption \(\bar{C}\).
+Say it decreases to 150. Then, the new equilibrium output is:
+\[Y = \frac{1}{1-0.5}(150 + 100) = \frac{1}{0.5}(250) = 500\]
+This is a decrease in output despite an increase in savings.
+
+\medskip
+To alleviate this, the government can conduct expansionary fiscal policy by increasing government spending \(\bar{G}\).
+Suppose \(\bar{G}\) is increased to 50. Then the new equilibrium output is:
+\[Y = \frac{1}{1-0.5}(150 + 100 + 50) = \frac{1}{0.5}(300) = 600\]
+}
