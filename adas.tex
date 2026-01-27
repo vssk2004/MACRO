@@ -1,0 +1,136 @@
+\section{Aggregate Demand and Aggregate Supply}
+
+The aggregate demand and aggregate supply (AD-AS) model is a fundamental framework in macroeconomics.
+It has two components:
+\begin{itemize}
+    \item \textbf{Aggregate demand (AD)}
+    \begin{itemize}
+        \item interest rates and aggregate output
+        \item monetary policy reaction function
+    \end{itemize}
+    \item \textbf{Aggregate supply (AS)}
+    \begin{itemize}
+        \item Phillips Curve and Okun's Law
+        \item inflation expectations
+    \end{itemize}
+\end{itemize}
+
+When graphed, the AD-AS model shows the relationship between the overall price level and the total output (real GDP) in an economy.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.1]
+
+% Axes
+\draw[->, thick] (0,0) -- (9,0) node[right] {output};
+\draw[->, thick] (0,0) -- (0,6) node[above] {inflation};
+
+% Aggregate Demand (continuous)
+\draw[thick, blue!70!black]
+(1.75,5) -- (8,1.5)
+node[right] {AD};
+
+% Aggregate Supply (continuous)
+\draw[thick, red!80!black]
+(0.8,1.9) -- (7.5,4.8)
+node[right] {AS};
+
+% Dashed equilibrium projections
+\draw[dashed, thick] (0,3.5) -- (4.5,3.5);
+\draw[dashed, thick] (4.5,0) -- (4.5,3.5);
+
+% Labels
+\node[left] at (0,3.5) {$\pi$};
+\node[below] at (4.5,0) {$Y$};
+
+\end{tikzpicture}
+\end{center}
+
+
+\newpage
+
+
+\subsection{Aggregate Demand}
+The aggregate demand (AD) curve represents the \emph{downward sloping} relationship between the overall price level and the total output.
+Why is it downward sloping? It is so for two reasons:
+\begin{itemize}
+    \item relationship between output \emph{Y} and real interest rates \emph{r}
+    \item relationship between real interest rates \emph{r} and inflation \(\pi\)
+\end{itemize}
+
+
+\subsubsection{Output and Real Interest Rates}
+Firstly, to understand the relationship between output \emph{Y} and real interest rates \emph{r}, we extend the consumption
+function (from the Keynesian Model) to include interest rates:
+\[C = \overline{C} + c(Y - \overline{T}) - \gamma_c r\text{,} \quad \text{where } \gamma_c > 0\]
+Here, \(\gamma_c\) is the sensitivity of consumption to real interest rates.
+It is negative because higher interest rates discourage consumption and encourage saving.
+
+Next, we extend the investment function to include interest rates:
+\[I = \overline{I} - \gamma_I r\text{,} \quad \text{where } \gamma_I > 0\]
+Here, \(\gamma_I\) is the sensitivity of investment to real interest rates.
+Finally, we assume government spending \emph{G} to be exogenous:
+\[G = \overline{G}\]
+
+Putting it all together, we have:
+\[Y = C + I + G\]
+
+\begin{equation}
+    Y = \overline{C} + c(Y - \overline{T}) - \gamma_C r + \overline{I} - \gamma_I r + \overline{G}
+\end{equation}
+
+We solve this for \(Y\) and obtain the relationship between \(Y\) and \(r\).
+\[Y = \frac{1}{1-c} \left( \overline{C} + c(Y - \overline{T}) - \gamma_C r + \overline{I} - \gamma_I r + \overline{G} \right)\]
+\[Y = \frac{1}{1-c} \left( \overline{C} - c\overline{T} + \overline{I} + \overline{G} \right) - \frac{1}{1-c}(\gamma_C + \gamma_I) r\]
+Now, let \(A\) denote the exogenous aggregate demand components:
+\[A = \frac{1}{1-c}\left(\overline{C} - c\overline{T} + \overline{I} + \overline{G}\right)\]
+Furthemore, let: \[\gamma = \frac{1}{1-c}(\gamma_C + \gamma_I)\]
+Thus, we have:
+\begin{equation}
+    Y = A - \gamma r
+\end{equation}
+This shows that output \(Y\) decreases as real interest rates \(r\) increase, establishing a negative relationship between the two.
+Now, we can think about the natural level of output \(Y^*\) when the real interest rate is at its natural level \(r^*\) and the
+economy's aggregate demand is at its natural level \(A^*\):
+\[Y^* = A^* - \gamma r^*\]
+
+Finally, we can express deviations from the natural levels:
+\begin{equation}
+    Y - Y^* = (A - A^*) - \gamma (r - r^*)
+\end{equation}
+Here, \(A - A^*\) represents demand shocks, which can be positive or negative.
+Shocks to aggregate demand include fiscal policy shocks, investment demand shocks, consumer sentiment, etc.
+
+
+\subsubsection{Inflation and Real Interest Rates}
+To study the relationship between inflation \(\pi\) and real interest rates \(r\), we use the monetary policy reaction function:
+\[
+i = r^* + \pi + \alpha(\pi - \pi^*)
+\]
+Here, \(i\) is the nominal interest rate set by the central bank, \(r^*\) is the natural real interest rate, \(\pi^*\) is the target inflation rate,
+and \(\alpha > 0\) indicates how aggressively the central bank responds.
+
+From the equation above, it is clear that the central bank increases interest rates in response to higher than normal inflation.
+It follows that there is a positive relationship between inflation \(\pi\) and real interest rates \(r\).
+
+\medskip
+
+Recall that the real interest rate \(r\) can be expressed as:
+\[r = i - \pi\]
+Substituting the monetary policy reaction function into this, we get:
+\begin{equation}
+    r = r^* + \alpha(\pi - \pi^*)
+\end{equation}
+
+
+\subsubsection{Aggregate Demand Curve}
+Now, substituting (7) into (6), we obtain the aggregate demand curve:
+\[
+Y - Y^* = (A - A^*) - \gamma \left( \alpha(\pi - \pi^*) \right)
+\]
+
+Suppose that \((A - A^*) = \epsilon_D\), where \(\epsilon_D\) is a shock to aggregate demand.
+Then,
+
+\[
+\boxed{Y - Y^* = \epsilon_D - \alpha \gamma (\pi - \pi^*)}
+\]
