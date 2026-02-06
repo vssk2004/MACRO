@@ -1,0 +1,459 @@
+\section{Solow-Swan Model}
+
+
+\subsection{Long Run Economic Growth}
+\dfn{Economic Growth}{Refers to the growth of the economy's potential real GDP per capita.}
+
+\medskip
+
+Until now, we have focused on short run fluctuations in real GDP around its potential level. However, over long periods of time, real GDP per capita tends to grow.
+Understanding the sources of long run economic growth is important because it determines how living standards change over time.
+Consider the following figure, which shows real GDP per capita of a few major countries.
+
+\begin{center}
+    \fbox{\includegraphics[scale=0.14]{GDPCAP1}}
+\end{center}
+
+As evident, there are large differences in real GDP per capita across countries. The reasons for these differences
+can be understood by studying the sources of long run economic growth.
+
+
+\subsection{Production Function}
+Factors that affect real output per person can be divided into two categories:
+\begin{itemize}
+    \item primary factors of production: physical capital, human capital, and natural resources
+    \item total factor productivity (TFP): the efficiency with which primary factors of production are used
+    (technology, land, and entrepreneurship)
+\end{itemize}
+Primary factors and total factor productivity together are referred to as factors of production.
+How can we formalise the way factors of production aﬀect real output per person? \emph{Production Function}.
+
+\medskip
+
+\dfn{Production Function}{A mathematical expression of the relationship between factors of production and output.
+It generally has the form:
+\[Y_t = A_t f(K_t, L_t)\]
+where \(Y_t\) is real output at time \(t\), \(A_t\) is total factor productivity, \(K_t\) is the physical capital stock,
+and \(L_t\) is the labour input.}
+
+
+\subsubsection{Standard Assumptions of Production Function}
+\begin{enumerate}
+    \item \textbf{Marginal product of capital is positive: \(\dv{Y_t}{K_t} > 0\)}
+    \begin{itemize}
+        \item Marginal product of capital (MPK) is the increase in output resulting from a one-unit increase in the capital stock, holding other factors (labour) constant.
+    \end{itemize}
+
+    \item \textbf{Marginal product of labour is positive: \(\dv{Y_t}{L_t} > 0\)}
+    \begin{itemize}
+        \item Marginal product of labour (MPL) is the increase in output resulting from a one-unit increase in the labour input, holding other factors (capital) constant.
+    \end{itemize}
+
+    \item \textbf{Diminishing marginal product of capital: \(\dv{MPK}{K_t} < 0\)}
+    \begin{itemize}
+        \item MPK declines as the capital stock increases, holding other factors (labour) constant.
+    \end{itemize}
+
+    \item \textbf{Diminishing marginal product of labour: \(\dv{MPL}{L_t} < 0\)}
+    \begin{itemize}
+        \item MPL declines as the labour input increases, holding other factors (capital) constant.
+    \end{itemize}
+
+    \item \textbf{Constant returns to scale (CRS)}
+    \begin{itemize}
+        \item Scaling up each primary factor by a factor of \(\lambda\) results in a \(\lambda\) times increase in the output;
+        \(f(\lambda K_t, \lambda L_t) = \lambda f(K_t, L_t)\).
+    \end{itemize}
+\end{enumerate}
+
+
+\subsubsection{Cobb-Douglas Production Function}
+The Cobb-Douglas production function is a widely used form for the production function satisfying all the standard assumptions.
+\[
+Y_t = A_t K_t^\alpha L_t^{1-\alpha}
+\]
+where \(0 < \alpha < 1\) is the output elasticity of capital.
+
+\prf{
+The Cobb-Douglas production function satisfies CRS:
+\[\begin{aligned}
+    f(\lambda K_t, \lambda L_t) &= (\lambda K_t)^\alpha (\lambda L_t)^{1-\alpha} = \lambda^\alpha K_t^\alpha \lambda^{1-\alpha} L_t^{1-\alpha} \\
+    &= \lambda K_t^\alpha L_t^{1-\alpha} \\
+    &= \lambda f(K_t, L_t)
+\end{aligned}
+\]}
+
+Now, it is important to understand the parameter \(\alpha\) in the production function.
+The parameter \(\alpha\) represents the share of output attributed to capital and labour in the Cobb-Douglas production function.
+
+
+\subsection{Capital Share and Profit Maximisation}
+Consider a firm that hires capital and labour. The firm's profit is:
+\[
+\Pi _t= \text{Revenue} - \text{Labour Costs} - \text{Capital Costs}
+\]
+\[
+\Pi _t= p Y_t - W L_t - (r + \delta) K_t
+\]
+where \(p\) is the selling price of output, \(W\) is the wage rate, \(r\) is the real rental interest rate, and \(\delta\) is the depreciation rate of capital.
+
+\medskip
+
+To maximise profits, the firm chooses the optimal amounts of capital and labour such that:
+\[\pdv{\Pi _t}{K_t} = 0 \quad \text{and} \quad \pdv{\Pi _t}{L_t} = 0\]
+
+
+\subsubsection{Profit-Maximising Capital}
+If we substitute the production function into the profit function we get:
+\[
+\Pi _t= p A_t K_t^\alpha L_t^{1-\alpha} - W L_t - (r + \delta) K_t
+\]
+Taking the derivative with respect to capital and setting it equal to zero:
+\[\pdv{\Pi _t}{K_t} = \alpha p A_t K_t^{\alpha-1} L_t^{1-\alpha} - (r + \delta) = 0\]
+Rearranging:
+\[\boxed{\alpha p A_t K_t^{\alpha-1} L_t^{1-\alpha} = (r + \delta)}\]
+This gives us the condition for profit-maximising capital. The LHS is the \emph{marginal revenue product of capital} (MRPK).
+It represents the additional revenue generated by employing one more unit of capital. Why? Recall that
+revenue is \(pY_t\), and MRPK is the derivative of revenue with respect to capital.
+The RHS is the cost incurred from adding an one unit of capital, which is the real interest rate and the depreciation rate.
+
+
+\subsubsection{Profit-Maximising Labour}
+Similarly, taking the derivative of the profit function with respect to labour and setting it equal to zero:
+\[\pdv{\Pi _t}{L_t} = (1-\alpha) p A_t K_t^\alpha L_t^{-\alpha} - W = 0\]
+Rearranging:
+\[\boxed{(1-\alpha) p A_t K_t^\alpha L_t^{-\alpha} = W}\]
+This gives us the condition for profit-maximising labour. The LHS is the \emph{marginal revenue product of labour} (MRPL).
+It represents the additional revenue generated by employing one more unit of labour.
+The RHS is the cost incurred from adding an one unit of labour, which is the wage rate.
+
+
+\subsubsection{Capital Share}
+Capital share is the share of output (national income) allocated to capital. It is
+represented by the parameter \(\alpha\) in the Cobb-Douglas production function.
+To see this consider the share of income paid to capital:
+\[\begin{aligned}
+    \text{Capital Share} &= \frac{\text{Income paid to capital}}{\text{Total income}} \\[0.6em]
+    &= \frac{(r + \delta) K_t}{p Y_t} \\[0.6em]
+    &= \frac{\alpha p A_t K_t^{\alpha-1} L_t^{1-\alpha} K_t}{p A_t K_t^\alpha L_t^{1-\alpha}} \\
+    &= \alpha
+\end{aligned}\]
+
+\nt{The concept of capital share is imperative to understanding the Solow-Swan Model.}
+
+
+\newpage
+
+
+\subsection{Growth Accounting}
+
+\dfn{Growth Accounting}{Growth accounting is a quantitative method used to analyze the contributions of
+factors of production (labor, capital, and technology) to a country's economic growth, measured by changes
+in GDP per capita.}
+
+\medskip
+
+The Taylor Series is a mathematical tool that approximates a function as an infinite sum of terms calculated from the values
+of its derivatives at a single point.
+We can approximate the growth rate of any variable using the first-order Taylor Series expansion.
+Consider a variable \(X_t\). Its growth rate from time \(t-1\) to time \(t\) is given by:
+
+\[\frac{X_t - X_{t-1}}{X_{t-1}} \approx \log\left(\frac{X_t}{X_{t-1}}\right)\]
+
+
+\subsubsection{Solow Residual}
+Consider the Cobb-Douglas production function:
+\[Y_t = A_t K_t^\alpha L_t^{1-\alpha}\]
+
+Now, consider the population of working age individuals \(L_t\). The Cobb-Douglas production function can be rewritten
+in per-worker terms by dividing both sides by \(L_t\):
+\[\frac{Y_t}{L_t} = A_t \left(\frac{K_t}{L_t}\right)^\alpha \quad \leftrightarrow \quad y_t = A_t k_t^\alpha\]
+
+Now, dividing the production function for period \(t\) by that for period \(t-1\):
+\[\frac{y_t}{y_{t-1}} = \frac{A_t}{A_{t-1}} \left(\frac{k_t}{k_{t-1}}\right)^\alpha\]
+
+Finally, taking the natural logarithm of both sides and rearranging:
+\[\log\left(\frac{y_t}{y_{t-1}}\right) = \log\left(\frac{A_t}{A_{t-1}}\right) + \alpha \log\left(\frac{k_t}{k_{t-1}}\right)\]
+
+From Taylor Series approximation of growth rates, we can rewrite the above equation as:
+\[\frac{y_t - y_{t-1}}{y_{t-1}} \approx \frac{A_t - A_{t-1}}{A_{t-1}} + \alpha \left(\frac{k_t - k_{t-1}}{k_{t-1}}\right)\]
+
+From the above equation, we can see that the growth rate of output per person can be decomposed into two components:
+\begin{itemize}
+    \item growth rate of total factor productivity (TFP): \(\frac{A_t - A_{t-1}}{A_{t-1}}\)
+    \item growth rate of capital per worker weighted by capital share: \(\alpha \left(\frac{k_t - k_{t-1}}{k_{t-1}}\right)\)
+\end{itemize}
+
+\dfn{Solow Residual}{The growth rate of total factor productivity (TFP) is often referred to as the Solow Residual.
+It captures the effects of technological progress, efficiency improvements, and other factors that enhance productivity.}
+
+\ex{Solow Residual in Major Countries}{
+\begin{center}
+    \includegraphics[scale=0.4]{TFPG1}
+\end{center}}
+
+An interesting pattern that can be observed from the above figure is that `advanced economies' tend to have lower growth in
+capital per person compared to `emerging economies'. This is not a coincidence.
+
+Advanced economies have already accumulated a large amount of capital per person. Hence,
+they do not need to invest as much in capital accumulation to sustain growth. Instead, they rely more on technological progress
+(TFP growth) to drive economic growth.
+
+\nt{The reason for this pattern is explained by the Solow-Swan Model.}
+
+
+\subsection{Solow-Swan Model}
+
+The Solow-Swan Model is a model of economic growth. It rationalises the patterns
+observed in growth accounting. Given the initial level of capital per person \(\frac{K_0}{L_0}\), 
+it describes how capital per person evolves over time and contributes to the growth in output per person.
+TFP growth rates can (and will) be added in this model.
+
+
+\subsubsection{Production and Saving Functions}
+We start with the Cobb-Douglas production function and the five standard assumptions in Section 6.2.1
+(constant returns to scale, positve marginal products, and diminishing marginal products).
+
+\[Y_t = A f(K_t, L_t)\]
+
+Since we assumed CRS, we can say that:
+
+\[\lambda Y_t = A f(\lambda K_t, \lambda L_t)\]
+
+Now, assume that \(\lambda = 1/L_t\).
+
+\begin{equation}
+    \tag{Production Function}
+    \boxed{\frac{Y_t}{L_t} = A f\left(\frac{K_t}{L_t}, 1\right) = A f\left(\frac{K_t}{L_t}\right)}
+\end{equation}
+
+Next, we assume that a fraction \(\theta\) of income (output) is saved by each person:
+
+\begin{equation}
+    \tag{Savings Function}
+    \boxed{\frac{S_t}{L_t} = \theta \frac{Y_t}{L_t} = \frac{I_t}{L_t}}
+\end{equation}
+
+
+\subsubsection{Assumptions on Investment}
+
+\begin{itemize}
+  \item Capital depreciates at a rate $d$
+  \item Population grows at a constant rate $n$
+  \item Investment per person $\dfrac{I_t}{L_t}$ is the sum of
+  \textit{replacement investment per person} and
+  \textit{net investment per person}
+  \begin{itemize}
+    \item \textit{replacement investment per person} is defined as
+    investment that maintains the capital per person
+    \item \textit{net investment per person} is defined as investment
+    that adds to the size of the capital per person
+  \end{itemize}
+\end{itemize}
+
+\[\frac{I_t}{L_t}
+=
+\underbrace{\left(
+\frac{K_{t+1}}{L_{t+1}} - \frac{K_t}{L_t}
+\right)}_{\text{net investment per person}}
+\;+\;
+\underbrace{(n+d)\frac{K_t}{L_t}}_{\text{replacement investment per person}}\]
+
+
+\subsubsection{Steady-State}
+\begin{itemize}
+    \item If net investment per person = 0, capital per person remains constant
+    \item If net investment per person \(>\) 0, capital per person increases
+    \item If net investment per person \(<\) 0, capital per person increases
+\end{itemize}
+
+Steady-state is a state of the economy where capital per person is unchanged. In
+steady-state we have:
+\[
+\frac{I_t}{L_t} = (n + d)\frac{K_t}{L_t} \quad \Rightarrow \quad \theta \frac{Y_t}{L_t} = (n + d)\frac{K_t}{L_t}
+\]
+
+Now, we can substitute the production function into the steady-state capital per person.
+\[
+\frac{Y_t}{L_t} = A f\left(\frac{K_t}{L_t}\right)
+\]
+\[
+\theta A f\left(\frac{K_t}{L_t}\right) = (n + d) \frac{K_t}{L_t}
+\]
+
+
+\subsubsection{Solow Diagram}
+The Solow diagram consists of three components:
+\begin{itemize}
+    \item production function (per person): \(\frac{Y_t}{L_t} = A f\left(\frac{K_t}{L_t}\right)\)
+    \item savings function (per person): \(\frac{S_t}{L_t} = \theta \frac{Y_t}{L_t}\)
+    \item replacement investment per person: \((n + d) \frac{K_t}{L_t}\)
+\end{itemize}
+
+\begin{center}
+    \includegraphics[scale=0.5]{SOLOW1}
+\end{center}
+
+\textbf{Observations}:
+\begin{itemize}
+    \item The production function exhibits positive marginal returns and diminishing marginal returns (to capital)
+    \item The savings function is a fraction \(0 < \theta < 1\) of the production function
+    \item The replacement investment per person curve has slope \(n + d\)
+    \item Since steady-state capital per person is \(\theta \frac{Y_t}{L_t} = (n + d)\frac{K_t}{L_t}\), the steady-state
+    capital per person is where the savings function and replacement investment per person line intersect
+\end{itemize}
+
+\begin{center}
+    \includegraphics[scale=0.4]{SOLOW2}
+\end{center}
+
+
+\newpage
+
+
+\subsection{Transitional Dynamics in Solow-Swan Model}
+Suppose that a country starts out with capital per person of \(\frac{K_0}{L_0}\). What happens to the level of capital per
+person over time? Does it stay the same or increase or decrease?
+
+The answer to this depends on whether \(\frac{K_0}{L_0}\) is greater or lower than the steady state level of capital per person.
+Consider the following diagram showing an economy starting at \(\frac{K_0}{L_0} < \left(\frac{K}{L}\right)^*\).
+
+\begin{center}
+    \includegraphics[scale=0.4]{SOLOW3}
+\end{center}
+
+The savings function is above the replacement investment line. This means:
+\[
+\theta \frac{Y_t}{L_t} > (n + d)\frac{K_t}{L_t} \quad \Rightarrow \quad \frac{I_t}{L_t} > (n + d)\frac{K_t}{L_t}
+\]
+\[
+\Rightarrow \left(\frac{K_{t+1}}{L_{t+1}} - \frac{K_t}{L_t}\right) \;\; + \;\; (n + d)\frac{K_t}{L_t} \;\; > \;\; (n + d)\frac{K_t}{L_t}
+\]
+\[
+\Rightarrow \underbrace{\left(
+\frac{K_{t+1}}{L_{t+1}} - \frac{K_t}{L_t}
+\right)}_{\text{net investment per person}} > 0
+\]
+
+Recall that \emph{net investment per person} is defined as investment that adds to
+the size of the capital per person. Therefore, the economy moves from \(\frac{K_0}{L_0}\) towards
+\(\left(\frac{K}{L}\right)^*\); the steady state level of capital per person.
+
+Furthermore, the lower the value of \(\frac{K_0}{L_0}\), the faster the growth of income
+(output) per person. This is owing to the law of diminishing marginal product.
+\underline{This means that a `developing' economy can grow faster than a `developed'}\\
+\underline{economy}.
+
+
+\subsubsection{Increase in Savings Rate}
+Suppose that an economy is at the steady state level of capital per person. Then, consumers
+become wary of the country's political environment and start saving more money. What impact will this
+have on capital and income per person?
+
+\medskip
+
+Firstly, recall that the savings function is: \(\theta \frac{Y_t}{L_t}\), where \(\theta\) is the fraction
+of income saved. If consumers become wary and start saving more, it means that the value of \(\theta\) increases.
+
+\begin{center}
+    \includegraphics[scale=0.4]{SOLOW4}
+\end{center}
+
+Needless to say, the income per person increases from the old steady state to the new steady state level
+because the level of capital per person increases.
+
+
+
+\subsubsection{Changes in TFP, Population, and Depreciation}
+The impact of a change in the savings rate was observed. What happens if:
+\begin{itemize}
+    \item TFP changes?
+    \item the population growth rate changes?
+    \item the depreciation rate changes?
+\end{itemize}
+
+\textbf{TFP}
+\begin{itemize}
+    \item If TFP increases, the production function and savings function shift up.
+    Meaning, higher income and capital per person.
+    \item If TFP decreases, the production function and savings function shift down.
+    Meaning, lower income and capital per person.
+\end{itemize}
+\begin{center}
+    \includegraphics[scale=0.25]{TFP1}
+\end{center}
+
+\textbf{Population Growth}
+\begin{itemize}
+    \item If population growth increases, the replacement investment per person line
+    becomes steeper. More investment is needed to maintain the same level of capital per
+    person. Therefore, at the current level of investment per person, the capital per
+    person falls.
+    \item If population growth decreases, the replacement investment per person line
+    becomes flatter. Less investment is needed to maintain the same level of capital per
+    person. Therefore, at the current level of investment per person, the capital per
+    person increase.
+\end{itemize}
+\begin{center}
+    \includegraphics[scale=0.3]{TFP2}
+\end{center}
+
+\textbf{Depreciation}
+\begin{itemize}
+    \item If depreciation increases, the replacement investment per person line
+    becomes steeper. More investment is needed to maintain the same level of capital per
+    person. Therefore, at the current level of investment per person, the capital per
+    person falls.
+    \item If depreciation decreases, the replacement investment per person line
+    becomes flatter. Less investment is needed to maintain the same level of capital per
+    person. Therefore, at the current level of investment per person, the capital per
+    person increase.
+\end{itemize}
+
+
+\newpage
+
+
+\subsection{Convergence Hypothesis}
+The Solow-Swan model predicts \emph{convergence hypothesis}. It means that if two countries
+approach the same steady state level of capital per person, but one was initially poor and the
+other was rich, then the poor country grows faster than the rich country.
+
+\medskip
+
+While this is what the Solow-Swan model predicts, the data does not reflect this.
+\begin{center}
+    \includegraphics[scale=0.55]{CH1}
+\end{center}
+If the Solow-Swan model's prediction is correct, then a negative trendline should have appeared in the
+data. However, the trendline is flat. Does this mean that the Solow-Swan model is a bad model?
+
+
+\subsubsection{Conditional Convergence}
+To answer the question posed regarding the Solow-Swan model. We must look at the assumptions of the
+model. The convergence hypothesis predicted by Solow-Swan model applies to countries that have same,
+or at least similar, characteristics: production function, saving rate, deprecation rate, population
+growth, etc.
+
+\newpage
+
+So, whether low income countries grow faster than high income countries should be assessed
+\emph{conditional on similar characteristics}. The feature of low income countries growing faster than high
+income countries conditional on similar characteristics is called \emph{conditional convergence}.
+
+\begin{center}
+    \includegraphics[scale=0.5]{CH2}
+\end{center}
+
+Although the trend is not strong, it still appears. As a country's real GDP per person
+falls, its annual growth rate increases. Therefore, it can be said that conditional convergence holds.
+
+
+\subsection{Sustainable Economic Growth}
+The Solow-Swan model predicts that there is no more growth once a country reaches the steady state. However,
+countries all around the world continue to grow every year. How can this inconsistency be explained?
+
+\medskip
+
+The answer is relatively straightforward: growth in TFP (technological progress). The implication is that
+capital per person alone cannot explain the growth in output per person.

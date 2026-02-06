@@ -5,7 +5,7 @@ It has two components:
 \begin{itemize}
     \item \textbf{Aggregate demand (AD)}
     \begin{itemize}
-        \item interest rates and aggregate output
+        \item interest rates and aggregate output (Keynesian Model)
         \item monetary policy reaction function
     \end{itemize}
     \item \textbf{Aggregate supply (AS)}
@@ -53,8 +53,8 @@ node[right] {AS};
 The aggregate demand (AD) curve represents the \emph{downward sloping} relationship between the overall price level and the total output.
 Why is it downward sloping? It is so for two reasons:
 \begin{itemize}
-    \item relationship between output \emph{Y} and real interest rates \emph{r}
-    \item relationship between real interest rates \emph{r} and inflation \(\pi\)
+    \item relationship between output \emph{Y} and real interest rates \emph{r} (Keynesian Model)
+    \item relationship between real interest rates \emph{r} and inflation \(\pi\) (Monetary Policy Reaction Function)
 \end{itemize}
 
 
@@ -74,9 +74,9 @@ Finally, we assume government spending \emph{G} to be exogenous:
 Putting it all together, we have:
 \[Y = C + I + G\]
 
-\begin{equation}
+\[
     Y = \overline{C} + c(Y - \overline{T}) - \gamma_C r + \overline{I} - \gamma_I r + \overline{G}
-\end{equation}
+\]
 
 We solve this for \(Y\) and obtain the relationship between \(Y\) and \(r\).
 \[Y = \frac{1}{1-c} \left( \overline{C} + c(Y - \overline{T}) - \gamma_C r + \overline{I} - \gamma_I r + \overline{G} \right)\]
@@ -85,9 +85,9 @@ Now, let \(A\) denote the exogenous aggregate demand components:
 \[A = \frac{1}{1-c}\left(\overline{C} - c\overline{T} + \overline{I} + \overline{G}\right)\]
 Furthemore, let: \[\gamma = \frac{1}{1-c}(\gamma_C + \gamma_I)\]
 Thus, we have:
-\begin{equation}
+\[
     Y = A - \gamma r
-\end{equation}
+\]
 This shows that output \(Y\) decreases as real interest rates \(r\) increase, establishing a negative relationship between the two.
 Now, we can think about the natural level of output \(Y^*\) when the real interest rate is at its natural level \(r^*\) and the
 economy's aggregate demand is at its natural level \(A^*\):
@@ -123,7 +123,7 @@ Substituting the monetary policy reaction function into this, we get:
 
 
 \subsubsection{Aggregate Demand Curve}
-Now, substituting (7) into (6), we obtain the aggregate demand curve:
+Now, substituting (5.2) into (5.1), we obtain the aggregate demand curve:
 \[
 Y - Y^* = (A - A^*) - \gamma \left( \alpha(\pi - \pi^*) \right)
 \]
@@ -134,3 +134,258 @@ Then,
 \[
 \boxed{Y - Y^* = \epsilon_D - \alpha \gamma (\pi - \pi^*)}
 \]
+
+
+\newpage
+
+
+\subsection{Aggregate Supply}
+The aggregate supply (AS) curve represents the \emph{upward sloping} relationship between the overall price level and the total output.
+Why is it upward sloping? It is so for two reasons:
+\begin{itemize}
+    \item relationship between unemployment \emph{u} and inflation \(\pi\) (Phillips Curve)
+    \item relationship between output \emph{Y} and unemployment \emph{u} (Okun's Law)
+\end{itemize}
+
+
+\subsubsection{Unemployment and Inflation}
+The Phillips Curve describes the relationship between unemployment and inflation. In its expectations-augmented form, it is given by:
+\begin{equation}
+    \pi = \pi^e - \phi(u - u^*) + \epsilon_{S}
+\end{equation}
+Here, \(\pi^e\) is the expected inflation rate, \(u^*\) is the natural rate of unemployment,
+\(\phi > 0\) indicates the sensitivity of inflation to unemployment deviations, and \(\epsilon_{S}\) represents supply shocks.
+
+From the Phillips curve, we can deduce that, holding inflation expectations fixed, a decrease in unemployment \(u\) increases
+inflation \(\pi\). Intuitively, when unemployment is low, workers have more bargaining power to demand higher wages,
+which can lead to increased production costs and higher prices.
+
+
+\subsubsection{Unemployment and Output}
+Okun's Law describes the relationship between unemployment and output. It states that:
+\begin{equation}
+    u - u^* = -\beta (Y - Y^*)
+\end{equation}
+Here, \(\beta > 0\) indicates the sensitivity of unemployment to output deviations.
+From Okun's Law, we can see that an increase in output \(Y\) leads to a decrease in unemployment \(u\).
+
+
+\subsubsection{Aggregate Supply Curve}
+Now, substituting (5.4) into (5.3), we obtain the aggregate supply curve:
+\[
+\boxed{\pi = \pi^e + \phi \beta (Y - Y^*) + \epsilon_{S}}
+\]
+This shows that inflation \(\pi\) increases as output \(Y\) increases, establishing a positive relationship between the two.
+
+\nt{To be more precise, this is called the \emph{short-run} aggregate supply (SRAS) curve because it assumes that inflation expectations \(\pi^e\)
+are fixed.}
+
+
+\subsubsection{Long-Run Aggregate Supply (LRAS)}
+In the long run, the aggregate supply curve is vertical at the natural level of output \(Y^*\) (\(Y = Y^*\)).
+Why? In the long run:
+\begin{itemize}
+    \item \(\epsilon_S = 0\)
+    \item inflation expectations \(\pi^e\) adjust to actual inflation \(\pi\), meaning \(\pi = \pi^e\)
+\end{itemize}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+% Axes
+\draw[->, thick] (0,0) -- (9,0) node[right] {output};
+\draw[->, thick] (0,0) -- (0,6) node[above] {inflation};
+
+% Long-run aggregate supply (LRAS)
+\draw[thick, red!80!black]
+(4.5,0) -- (4.5,5.5)
+node[above] {LRAS};
+
+% Output label
+\node[below] at (4.5,0) {$Y^*$};
+\end{tikzpicture}
+\end{center}
+
+
+\newpage
+
+
+\subsection{Long Run Equilibrium}
+Like the LRAS, there is also a long-run aggregate demand (LRAD) curve. It occurs when \(\epsilon_D = 0\).
+Therefore, the long-run aggregate demand (LRAD) curve is given by:
+
+\begin{equation}
+  \tag{LRAD}
+    Y - Y^* = - \alpha \gamma (\pi - \pi^*)
+\end{equation}
+\begin{equation}
+  \tag{LRAS}
+    Y = Y^*
+\end{equation}
+
+The long-run equilibrium occurs at the intersection of the LRAD and LRAS curves.
+At this point, output \(Y\) is at its natural level \(Y^*\), and inflation \(\pi\) is at its target level \(\pi^*\).
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+% Axes
+\draw[->, thick] (0,0) -- (9,0) node[right] {output};
+\draw[->, thick] (0,0) -- (0,6) node[above] {inflation};
+% Long-run aggregate demand (LRAD)
+\draw[thick, blue!70!black]
+(1.75,5) -- (8,1.5)
+node[right] {LRAD};
+% Long-run aggregate supply (LRAS)
+\draw[thick, red!80!black]
+(4.5,0) -- (4.5,5.5)
+node[above] {LRAS};
+% Dashed equilibrium projections
+\draw[dashed, thick] (0,3.5) -- (4.5,3.5);
+\draw[dashed, thick] (4.5,0) -- (4.5,3.5);
+% Labels
+\node[left] at (0,3.5) {$\pi^*$};
+\node[below] at (4.5,0) {$Y^*$};
+\end{tikzpicture}
+\end{center}
+
+
+
+\subsection{Short Run Equilibrium}
+In the short run, the economy can deviate from its long-run equilibrium due to demand and supply shocks.
+\begin{equation}
+  \tag{SRAD}
+    Y - Y^* = \epsilon_D - \alpha \gamma (\pi - \pi^*)
+\end{equation}
+\begin{equation}
+  \tag{SRAS}
+    \pi = \pi^e + \phi \beta (Y - Y^*) + \epsilon_{S}
+\end{equation}
+
+Now, we study \(Y\) and \(\pi\) by introducing shocks. There are two types of shocks:
+\begin{itemize}
+    \item \textbf{Temporary shocks}: temporary changes in \(\epsilon_D\) and \(\epsilon_S\). Short run effects but no long run effects.
+    \item \textbf{Permanent shocks}: permanent changes in exogenous parameters. Short run effects and long run effects.
+\end{itemize}
+
+Each time, the economy begins at long-run equilibrium. Then, a shock occurs, and the economy moves to a new
+short-run equilibrium.
+
+
+\subsubsection{Temporary Shocks}
+
+\paragraph{Positive Demand Shock (\(\epsilon_D > 0\)).}
+Suppose that there is an investment boom, leading to an increase in aggregate demand (\(\epsilon_D > 0\)).
+In the short run, the AD curve shifts to the right.
+\begin{center}
+    \includegraphics[scale=0.54]{ADAS1}
+\end{center}
+In the short run, this results in higher output \(Y_1\) and higher inflation \(\pi_1\). Why?
+An increase in investment demand increases output, decreases
+unemployment, increases wages and business costs, hence increases inflation along SRAS.
+In the long run, however, inflation returns to \(\pi^*\) and output returns to \(Y^*\).
+
+\paragraph{Negative Demand Shock (\(\epsilon_D < 0\)).}
+Suppose that consumer confidence falls, leading to a decrease in aggregate demand (\(\epsilon_D < 0\)).
+In the short run, the AD curve shifts to the left.
+\begin{center}
+    \includegraphics[scale=0.54]{ADAS2}
+\end{center}
+In the short run, this results in lower output \(Y_1\) and lower inflation \(\pi_1\). Why?
+A decrease in consumer confidence decreases output (as people spend less), increases
+unemployment, decreases wages and business costs, hence decreases inflation along SRAS.
+In the long run, however, inflation returns to \(\pi^*\) and output returns to \(Y^*\).
+
+\paragraph{Positive Supply Shock (\(\epsilon_S > 0\)).}
+Suppose that energy prices rise, leading to a positive supply shock (\(\epsilon_S > 0\)).
+In the short run, the AS curve shifts to the left.
+\begin{center}
+    \includegraphics[scale=0.54]{ADAS3}
+\end{center}
+In the short run, this results in lower output \(Y_1\) and higher inflation \(\pi_1\). Why?
+An increase in inflation leads central bank to increase real interest
+rates, thereby reducing investment and consumption, hence output
+decreases along AD.
+In the long run, inflation returns to \(\pi^*\) and output returns to \(Y^*\).
+
+
+\subsubsection{Demand and Supply Shocks}
+From the temporary shocks above, we can observe an interesting trend.
+\begin{itemize}
+    \item Demand shocks drive inflation and output in \emph{same direction}
+    \begin{itemize}
+        \item both rise in response to positive demand shocks
+        \item both fall in response to negative demand shocks
+    \end{itemize}
+    \item Supply shocks drive inflation and output in \emph{opposite directions}
+    \begin{itemize}
+        \item inflation rises and output falls in response to positive supply shocks
+        \item inflation falls and output rises in response to negative supply shocks
+    \end{itemize}
+\end{itemize}
+
+\nt{By looking at whether inflation and output are moving together or
+not, we have a \emph{tell-tale} sign of whether demand shocks or supply
+shocks are dominant. We can use this knowledge to observe real-world data
+and infer the underlying shocks affecting the economy.}
+
+
+\subsubsection{Slope of Demand and Supply Curves}
+For a given shock, the slopes of the AD and AS curves determine the magnitude of changes in output and inflation.
+Let's analyse what this means with an example. Suppose that there is an energy price increase, leading to a positive supply shock (\(\epsilon_S > 0\)).
+Now, we can consider two scenarios:
+\begin{itemize}
+    \item \textbf{Normal AD curve}
+    \item \textbf{Flat AD curve}: A flat AD curve implies that changes in inflation lead to large changes in output.
+    In this case, the economy experiences a moderate increase in inflation but a significant decrease in output.
+\end{itemize}
+
+To understand this better, consider the equation for the AD curve:
+\[
+Y - Y^* = \epsilon_D - \alpha \gamma (\pi - \pi^*)
+\]
+Now, we take the derivative of inflation \(\pi\) with respect to output \(Y\):
+\[
+\dv{\pi}{Y} = - \frac{1}{\alpha \gamma}
+\]
+From this, we can see that a larger \(\alpha \gamma\) results in a flatter AD curve.
+Here, \(\alpha\) represents the central bank's responsiveness to inflation deviations,
+and \(\gamma\) represents the sensitivity of output to real interest rates.
+A larger \(\alpha\) indicates that the central bank responds more aggressively to
+changes in inflation, resulting in larger adjustments in interest rates and, consequently,
+greater output fluctuations for a given change in inflation.
+
+\begin{center}
+    \includegraphics[scale=0.54]{ADAS4}
+\end{center}
+
+
+\subsection{Permanent Shocks}
+Recall that the LRAD and LRAS curves are given by:
+\begin{equation}
+  \tag{LRAD}
+    Y - Y^* = - \alpha \gamma (\pi - \pi^*)
+\end{equation}
+\begin{equation}
+  \tag{LRAS}    
+    Y = Y^*
+\end{equation}
+
+
+\subsubsection{Growth in Potential Output}
+Suppose that output \(Y^*\) grows over time due to technological progress and increases in the labor force.
+This causes both the LRAS and LRAD curves to shift to the right over time.
+While the output level \(Y^*\) increases, the inflation rate \(\pi^*\) remains constant if the central bank maintains its target.
+\begin{center}
+    \includegraphics[scale=0.54]{ADAS5}
+\end{center}
+
+
+\subsubsection{Disinflation}
+Suppose that the central bank decides to lower its target inflation rate.
+This causes the LRAD curve to shift downwards permanently.
+\begin{center}
+    \includegraphics[scale=0.55]{ADAS6}
+\end{center}
+In the short run, this results in lower inflation (\(\pi_1\)) and lower output (\(Y_1\)).
+Over time, as inflation expectations fall from \(\pi^e = \pi^*\) to \(\pi^e = \pi^{**}\), the economy returns to its natural level of
+output \(Y^*\) at the new lower inflation rate.
+An important implication of this is that the size of recession is mild if SRAS is steep, but deep if SRAS is flat.
